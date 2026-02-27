@@ -1,4 +1,3 @@
-# AI Agent フレームワーク
 ## 種類
 - LangChain/LangGraph
 - OpenAI Agent
